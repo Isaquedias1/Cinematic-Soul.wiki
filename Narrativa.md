@@ -1,0 +1,36 @@
+## 3. Narrativa
+
+
+### 3.1. História Principal
+
+[Dica: Apresente um resumo da história principal do jogo. Destaque o enredo principal, incluindo o cenário, o protagonista, o antagonista e o conflito central. Por exemplo, "Em um reino mágico ameaçado por um feiticeiro maligno, um jovem herói deve embarcar em uma jornada épica para coletar artefatos lendários e salvar o mundo."]
+
+Resumo:
+
+### 3.2. Personagens
+
+[Dica: Liste e descreva os personagens principais e suas características. Inclua informações sobre a aparência, personalidade, habilidades e papel na história.] Por exemplo:
+
+Herói: Um jovem corajoso com habilidades mágicas. Determinado e altruísta, ele busca salvar o reino.
+Feiticeiro Maligno: O antagonista principal, que deseja dominar o mundo com sua magia negra.
+Mentor: Um sábio ancião que guia o herói em sua jornada, fornecendo conselhos e treinamento.
+Aliados: Companheiros que ajudam o herói em sua missão, cada um com habilidades únicas.
+
+### 3.3. Cenários
+
+[Dica: Descreva os principais cenários e ambientes do jogo. Inclua detalhes sobre a aparência, atmosfera e elementos interativos.] Por exemplo:
+
+Floresta Encantada: Um local misterioso cheio de criaturas mágicas e segredos escondidos.
+Castelo do Feiticeiro: A fortaleza sombria onde o antagonista reside, repleta de armadilhas e inimigos perigosos.
+Cidade do Herói: Uma cidade vibrante e movimentada, onde o jogador pode encontrar missões secundárias e itens úteis.
+
+### 3.4. Missões e Quests
+
+[Dica: Detalhe as principais missões e quests do jogo, incluindo objetivos e recompensas. Divida as missões principais e secundárias.] Por exemplo:
+
+Missão Principal: Recupere o artefato sagrado do Templo Antigo para impedir o feiticeiro.
+Objetivo: Encontrar e trazer de volta o artefato.
+Recompensa: Uma nova habilidade mágica e progresso na história.
+Missão Secundária: Ajudar o ferreiro da cidade a encontrar materiais raros.
+Objetivo: Coletar 5 pedaços de minério encantado.
+Recompensa: Uma espada poderosa e pontos de experiência.
