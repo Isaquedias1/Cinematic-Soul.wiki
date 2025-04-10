@@ -1,4 +1,4 @@
-## 1.Informações gerais
+## 1. Informações gerais
 
 ### 1.1. Título do Jogo
 
