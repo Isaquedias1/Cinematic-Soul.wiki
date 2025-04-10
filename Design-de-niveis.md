@@ -1,0 +1,14 @@
+## 4. Design de Níveis
+
+
+### 4.1. Estrutura dos Níveis
+
+[Dica: Explique a estrutura e progressão dos níveis. Descreva como os níveis são organizados e como o jogador avança de um nível para o outro. Por exemplo, "O jogo é dividido em 10 níveis principais, cada um com uma série de sub-níveis ou áreas. O jogador deve completar objetivos específicos em cada nível para desbloquear o próximo. O nível final culmina em uma batalha contra o chefe principal."]
+
+Estrutura:
+
+### 4.2. Mapas e Layouts
+
+[Dica: Inclua esboços ou descrições dos mapas e layouts dos níveis. Forneça detalhes sobre a disposição dos elementos no nível, como áreas exploráveis, inimigos, itens e obstáculos. Por exemplo, "O layout do primeiro nível inclui uma área inicial segura, seguida por uma série de plataformas sobre um abismo, com inimigos posicionados em pontos estratégicos e itens escondidos em áreas de difícil acesso."]
+
+Mapas:
