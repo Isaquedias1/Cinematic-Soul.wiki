@@ -2,3 +2,7 @@ Na primeira cena ocorre da personagem se movendo até o escritório de seu chefe
 
 https://github.com/user-attachments/assets/4ab439c4-2d3f-4d65-9f6e-a07ce7c5af0b
 
+
+O responsável pela construção e planejamento da fase foi: Enzo Luciano.
+
+O responsável pelo código foi: Isaque Dias.
