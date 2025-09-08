@@ -56,4 +56,4 @@
 
 [Cena 2](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-2)
 
-[Cena 3](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-%23)
+[Cena 3](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-3)
