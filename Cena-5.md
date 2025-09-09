@@ -1,1 +1,1 @@
-cena final do menino e a garça com kung fu panda
+Cena aonde Jenny enfrenta o Ex malvado dela inspirado na história de Scott Pilgrim
