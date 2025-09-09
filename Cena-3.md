@@ -80,12 +80,12 @@ public class MovimentoRotacao : MonoBehaviour
 
 ```
 
-A cena foi corrigida já que houve erros com movimentação e a colisão ocasionando no video abaixo:
-
 Utilizamos diversos elementos pela fase que estão listados abaixo:
 
-Eggman:
+- Eggman:
 
-Sonic:
+- Sonic:
 
-Cenário:
+- Cenário:
+
+A cena foi corrigida já que houve erros com movimentação e a colisão ocasionando no video abaixo:
