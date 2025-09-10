@@ -10,8 +10,3 @@ Responsáveis pela cena:
 - Pedro e Hudson:
   - Criação dos códigos
 
-- Compadecida:
-
-- Cenário:
-
-- Chicó e João Grilo:
