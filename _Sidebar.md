@@ -52,6 +52,11 @@
 
 - [6.2. Efeitos Sonoros](https://github.com/Isaquedias1/Cinematic-Soul/wiki/6.-%C3%81udio#62-efeitos-sonoros)
 
+[7. Códigos](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-Códigos-do-projeto)
+
+- [7.1. Códigos de movimento](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-Códigos-do-projeto)
+
+
 [Cena 1](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-1)
 
 [Cena 2](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-2)
