@@ -1,11 +1,11 @@
 Nessa cena o jogador irá se encontrar no quarto e a personagem dirá que vai assistir algo para relaxar e o jogador irá até a cadeira e interagir com ela para ela assistir.
 
-Responsáveis pela cena:
+Responsáveis por cada parte:
 
 - Isaque e Enzo:
-  - Montagem da cena
+  - Ficaram responsáveis pelo desenvolvimento do level design da cena, montando todo o quarto e posicionamento da personagem
 
 - Pedro e Hudson:
-  - Criação dos códigos
+  - Ficaram responsáveis pelo pela implementação dos colisores e dos scripts de movimentação e câmera
 
 Video da cena:
