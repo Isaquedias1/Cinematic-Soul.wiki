@@ -54,6 +54,16 @@
 
 - [6.2. Efeitos Sonoros](https://github.com/Isaquedias1/Cinematic-Soul/wiki/6.-%C3%81udio#62-efeitos-sonoros)
 
+[7. Códigos](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-Códigos-do-projeto)
+
+- [7.1. Códigos de movimento](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#71-c%C3%B3digos-movimento)
+
+- [7.2. Códigos de transição de cena](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#72-c%C3%B3digos-de-transi%C3%A7%C3%A3o-de-cena)
+
+  - [7.2.1 Códigos de transição de cena da Aparecida](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#721-c%C3%B3digo-de-transi%C3%A7%C3%A3o-de-cena-da-aparecida)
+
+- [7.3 Códigos de cair para fora da tela](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#73-c%C3%B3digos-de-cair-para-fora-da-tela)
+
 [Cena 1](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-1)
 
 [Cena 2](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-2)
