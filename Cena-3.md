@@ -22,13 +22,4 @@
     - Rotação com  as teclas **Q** (esquerda) e **E** (direita)
     - Pulo com a tecla Espaço
 
-
-Utilizamos diversos elementos pela fase que estão listados abaixo:
-
-- Eggman:
-
-- Sonic:
-
-- Cenário:
-
 A cena foi corrigida já que houve erros com movimentação e a colisão ocasionando no video abaixo:
