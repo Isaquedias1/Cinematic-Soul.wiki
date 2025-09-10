@@ -7,7 +7,3 @@ Responsáveis pela cena:
 
 - Pedro e Hudson:
   - Criação dos códigos
-
-- Mestre Oogway
-
-- Cenário
