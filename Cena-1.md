@@ -8,10 +8,4 @@ Responsáveis por cada parte:
 - Pedro e Hudson:
   - Criação dos códigos
 
-- Chefe:
-
-- Escritório:
-
-- Sala do chefe:
-
 Video da cena:
