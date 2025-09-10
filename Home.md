@@ -66,6 +66,9 @@
 
 - [7.3 Códigos de cair para fora da tela](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#73-c%C3%B3digos-de-cair-para-fora-da-tela)
 
+- [7.4 Código de fala](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#74-c%C3%B3digos-fala)
+
+
 [Cena 1](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-1)
 
 [Cena 2](https://github.com/Isaquedias1/Cinematic-Soul/wiki/Cena-2)
