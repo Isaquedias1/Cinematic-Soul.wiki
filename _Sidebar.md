@@ -58,7 +58,7 @@
 
 - [7.2. Códigos de transição de cena](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#72-c%C3%B3digos-de-transi%C3%A7%C3%A3o-de-cena)
 
--- [7.2. Códigos de transição de cena](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#72-c%C3%B3digos-de-transi%C3%A7%C3%A3o-de-cena)
+ -- [7.2. Códigos de transição de cena](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#72-c%C3%B3digos-de-transi%C3%A7%C3%A3o-de-cena)
 
 
 
