@@ -8,7 +8,3 @@ Responsáveis pela cena:
 - Pedro e Hudson:
   - Criação dos códigos
 
-- Ex Malvado:
-
-- Cenário
-
