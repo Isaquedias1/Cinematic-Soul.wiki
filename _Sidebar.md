@@ -66,6 +66,10 @@
 
 - [7.4 Código de fala](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#74-c%C3%B3digos-fala)
 
+- [7.5 Código do chefe](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#75-c%C3%B3digo-do-chefe-ex)
+
+  -[7.5.1 Código de fala do chefe](https://github.com/Isaquedias1/Cinematic-Soul/wiki/7.-C%C3%B3digos-do-projeto#751-c%C3%B3digo-fala-do-chefe)
+
 
 
 
