@@ -8,8 +8,4 @@ Responsáveis pela cena:
 - Pedro e Hudson:
   - Criação dos códigos
 
-- Quarto:
-
-- Elementos do quarto:
-
 Video da cena:
