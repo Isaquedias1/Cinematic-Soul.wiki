@@ -1,4 +1,4 @@
-Na primeira cena ocorre da protagonista jenny se movendo até o escritório de seu chefe para conversar com ele, ele diz para ela ir para casa que ela estava cometendo muitos erros e que se continuar ia ser demitida, ao passar um tempo ela será movida para a próxima cena.
+Na primeira cena ocorre da protagonista jenny se movendo até o escritório de seu chefe para conversar com ele, ele diz para ela ir para casa que ela estava cometendo muitos erros e que se continuar ia ser demitida, onde Jenny é movida para a próxima cena.
 
 Responsáveis por cada parte:
 
