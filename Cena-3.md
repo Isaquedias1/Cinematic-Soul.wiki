@@ -20,6 +20,12 @@
     - Rotação com  as teclas **Q** (esquerda) e **E** (direita)
     - Pulo com a tecla Espaço
 
+imagem da cena:
+
+<img width="1090" height="448" alt="image" src="https://github.com/user-attachments/assets/c0ffbc6d-2b16-423f-a2a4-21c208589621" />
+
+<img width="556" height="415" alt="image" src="https://github.com/user-attachments/assets/088e6af3-f520-484d-8b46-248f751ed000" />
+
 video da cena:
 
 [video](https://drive.google.com/file/d/1yxyLXyiK3-OhJsnQyMq2xLgZ8CAploAa/view?usp=sharing)
