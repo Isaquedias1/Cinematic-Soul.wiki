@@ -8,3 +8,6 @@ Responsáveis pela cena:
 - Pedro e Hudson:
   - Criação dos códigos
 
+Vídeo da cena:
+
+[vídeo](https://drive.google.com/file/d/1i37xvhUXYfm3dtfSHul8iiBnEoZ7fd8n/view?usp=sharing)
