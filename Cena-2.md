@@ -9,3 +9,5 @@ Responsáveis por cada parte:
   - Ficaram responsáveis pelo pela implementação dos colisores e dos scripts de movimentação e câmera
 
 Video da cena:
+
+[video](https://drive.google.com/file/d/1r3VB7OP7mSiwUPlyJAIMBDXrRwxZjRgE/view?usp=sharing)
