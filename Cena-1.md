@@ -9,3 +9,5 @@ Responsáveis por cada parte:
   - Ficaram responsáveis pelo pela implementação dos colisores e dos scripts de movimentação, fala e câmera, alem da da joint na porta do escritório do chefe
 
 Video da cena:
+
+[video](https://drive.google.com/file/d/1-pm_l68KUZbtKNUz8IJxacEiRFKOaE49/view?usp=sharing)
