@@ -10,7 +10,6 @@ Responsáveis por cada parte:
 
 Imagem da cena:
 
-<img width="1212" height="506" alt="image" src="https://github.com/user-attachments/assets/965b69a0-8f49-4845-9fda-69ce4543d18f" />
 
 
 Video da cena:
