@@ -1,7 +1,5 @@
 [Projeto no drive](https://drive.google.com/drive/folders/1BP93GPgowZ3hT1WqVN88iYhbxMbgAz2Y?usp=sharing)
 
- [Vídeo da cena](https://drive.google.com/file/d/1G_FV1tv1cH7wtOlKFhoDN46TYX5T76d-/view?usp=sharing)
-
  Jenny assiste ao filme do Sonic, até que uma fenda dimensional se abre por conta do ouriço. Ela começa a pular plataformas e esquivar-se de inimigos. Eggman, o vilão, deixa cair uma esmeralda que abre uma nova fenda. Ao tocar nela, Jenny acorda e troca de filme, mas acaba dormindo novamente.
 
 ## Participantes e Responsabilidades
@@ -22,6 +20,6 @@
     - Rotação com  as teclas **Q** (esquerda) e **E** (direita)
     - Pulo com a tecla Espaço
 
-A cena foi corrigida já que houve erros com movimentação e a colisão ocasionando no video abaixo:
+video da cena:
 
 [video](https://drive.google.com/file/d/1yxyLXyiK3-OhJsnQyMq2xLgZ8CAploAa/view?usp=sharing)
